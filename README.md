@@ -1,0 +1,2 @@
+# sorular
+Sorular veri dosyası
